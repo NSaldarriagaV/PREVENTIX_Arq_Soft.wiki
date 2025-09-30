@@ -3,4 +3,4 @@
 ---
 
 ## Repositorio
-[PREVENTIX](https://github.com/NSaladarriagaV/PREVENTIX_Arq_Soft)
+[PREVENTIX](https://github.com/NSaldarriagaV/PREVENTIX_Arq_Soft)
