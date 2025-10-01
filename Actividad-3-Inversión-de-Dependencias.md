@@ -1,6 +1,6 @@
 # Inversión de Dependencias en el Sistema de Recomendaciones
 
-## 🎯 Clase seleccionada: `ml_model.py` – Sistema de recomendaciones
+##  Clase seleccionada: `ml_model.py` – Sistema de recomendaciones
 
 ### ¿Por qué esta es la mejor opción?
 
@@ -20,7 +20,7 @@
 4. **Potencial de mejora**  
    La arquitectura actual limita la posibilidad de integrar otros algoritmos de recomendación (KNN, Collaborative Filtering, Content-Based, etc.).
 
-## 🧠 Conceptos clave
+##  Conceptos clave
 
 ### ¿Qué es KNN?
 **K-Nearest Neighbors (KNN)** es un algoritmo supervisado, no paramétrico, que clasifica o predice basándose en la **proximidad** (distancia) entre vectores de características.  
@@ -36,7 +36,7 @@ Un **Mock** es una **implementación simulada** (doble de prueba) que cumple el 
 
 ---
 
-## 🔹 Paso 1: Crear la abstracción (Interfaz)
+## 1: Crear la abstracción (Interfaz)
 
 Archivo: `appointments/recommendation_interface.py`
 
@@ -48,7 +48,7 @@ Archivo: `appointments/recommendation_interface.py`
 
 ---
 
-## 🔹 Paso 2: Implementación concreta con KNN
+## 2: Implementación concreta con KNN
 
 Clase: `KNNRecommendationService`
 
@@ -60,7 +60,7 @@ Clase: `KNNRecommendationService`
 
 ---
 
-## 🔹 Paso 3: Implementación alternativa (Mock para Testing)
+## 3: Implementación alternativa (Mock para Testing)
 
 Clase: `MockRecommendationService`
 
@@ -71,7 +71,7 @@ Clase: `MockRecommendationService`
 
 ---
 
-## 🔹 Paso 4: Factory / Contenedor de dependencias
+## 4: Factory / Contenedor de dependencias
 
 Clase: `RecommendationServiceFactory`
 
@@ -83,7 +83,7 @@ Clase: `RecommendationServiceFactory`
 
 ---
 
-## 🔹 Paso 5: Refactorización de vistas
+## 5: Refactorización de vistas
 
 Aplicación de la inversión de dependencias en el sistema de recomendaciones:
 
@@ -96,7 +96,7 @@ Aplicación de la inversión de dependencias en el sistema de recomendaciones:
 
 ---
 
-## 🔹 Paso 6: Pruebas de la inversión de dependencias
+## 6: Pruebas de la inversión de dependencias
 
 - Verificar que todas las implementaciones cumplen el contrato de la interfaz.  
 - Tests para el **factory** de servicios de recomendación.  
