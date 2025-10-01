@@ -1,11 +1,11 @@
 # Actividad Bono – Implementación de Notificaciones con Patrón Observer
 
-En esta actividad se extendió el proyecto **PREVENTIX** con una nueva funcionalidad:  
+En esta actividad se extendió en la rama Actividad4/strategy-factory-desde-nico del proyecto **PREVENTIX** con una nueva funcionalidad:  
 **envío automático de notificaciones por correo electrónico** para recordar a los usuarios sobre sus citas médicas.
 
 ---
 
-## 📌 Descripción de la funcionalidad
+## Descripción de la funcionalidad
 La aplicación ahora permite enviar un **recordatorio por email** cuando una cita médica está próxima a realizarse.  
 
 - El sistema identifica citas que ocurrirán en la siguiente hora.  
@@ -14,7 +14,7 @@ La aplicación ahora permite enviar un **recordatorio por email** cuando una cit
 
 ---
 
-## ⚙️ Uso
+## Uso
 Para ejecutar manualmente el envío de recordatorios, se agregó un **management command**:
 
 ```bash
