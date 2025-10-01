@@ -107,7 +107,7 @@ Aplicación de la inversión de dependencias en el sistema de recomendaciones:
 
 ---
 
-## 📖 Documentación adicional
+## Documentación adicional
 
 Puedes consultar la documentación completa aquí:  
 👉 [DEPENDENCY_INVERSION_DOCUMENTATION.md](https://github.com/NSaldarriagaV/PREVENTIX_Arq_Soft/blob/juanes/appointments/DEPENDENCY_INVERSION_DOCUMENTATION.md)
