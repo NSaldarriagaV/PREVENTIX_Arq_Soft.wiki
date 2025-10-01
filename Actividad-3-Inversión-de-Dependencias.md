@@ -20,6 +20,20 @@
 4. **Potencial de mejora**  
    La arquitectura actual limita la posibilidad de integrar otros algoritmos de recomendación (KNN, Collaborative Filtering, Content-Based, etc.).
 
+## 🧠 Conceptos clave
+
+### ¿Qué es KNN?
+**K-Nearest Neighbors (KNN)** es un algoritmo supervisado, no paramétrico, que clasifica o predice basándose en la **proximidad** (distancia) entre vectores de características.  
+- Idea central: objetos similares tendrán características similares.  
+- Parámetros clave: `k` (número de vecinos) y la **métrica de distancia** (p. ej., euclidiana).  
+- En nuestro contexto de recomendaciones: encuentra las citas/usuarios **más parecidos** y sugiere en función de esos “vecinos”.
+
+### ¿Qué es un Mock?
+Un **Mock** es una **implementación simulada** (doble de prueba) que cumple el **mismo contrato** que el componente real pero **sin lógica pesada ni dependencias externas**.  
+- Objetivo: pruebas **rápidas, deterministas y aisladas**, sin entrenar modelos ni acceder a archivos/BD.  
+- En nuestro contexto: `MockRecommendationService` devuelve resultados predecibles para verificar la **inyección de dependencias** y el flujo de la app.
+
+
 ---
 
 ## 🔹 Paso 1: Crear la abstracción (Interfaz)
