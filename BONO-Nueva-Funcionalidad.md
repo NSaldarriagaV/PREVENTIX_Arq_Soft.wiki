@@ -1,7 +1,7 @@
 # Actividad Bono – Implementación de Notificaciones con Patrón Observer
 
-En esta actividad se extendió en la rama `Actividad4/strategy-factory-desde-nico` del proyecto **PREVENTIX** con una nueva funcionalidad:  
-**envío automático de notificaciones por correo electrónico** para recordar a los usuarios sobre sus citas médicas.
+En esta actividad se extendió en la rama `Actividad4/strategy-factory-desde-nico` de PREVENTIX con una nueva funcionalidad:  
+*envío automático de notificaciones por correo electrónico* para recordar a los usuarios sobre sus citas médicas.
 
 ---
 
